@@ -43,7 +43,9 @@ body {
     height: 180px;  /* фиксируем высоту */
     object-fit: cover; /* обрезаем лишнее, но все видео будут одинаковой высоты */
 }
-
+.video-card video:hover {
+     filter: brightness(90%);
+}
 .video-description {
     display: flex;
     flex-direction: column;
