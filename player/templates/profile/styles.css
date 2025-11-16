@@ -112,3 +112,61 @@ body {
     display: flex;
     flex-direction: column;
 }
+h3 {
+    font-family: 'Arial', sans-serif; /* Чистый и читаемый шрифт */
+    font-weight: 600;                  /* Немного жирнее, чтобы выделялось */
+    font-size: 1.5rem;                 /* Хороший размер для заголовка */
+    color: #2c3e50;                    /* Тёмно-синий, строго и аккуратно */
+    margin-bottom: 10px;               /* Отступ снизу от контента */
+}
+#saved-videos h3 {
+    color: #27ae60; /* зелёный */
+}
+#no-saved-videos, #no-videos {
+    font-family: 'Arial', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #7f8c8d;          /* серый, мягкий */
+    text-align: center;
+    padding: 20px;
+    transition: opacity 0.3s ease;
+}
+.video-description h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #34495e;
+    margin: 0 0 5px 0;
+}
+
+.video-description h5 {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: #7f8c8d;
+    margin: 2px 0;
+}
+.save-btn {
+    background-color: #2980b9;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #c0392b;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background-color: #3498db;
+}
+
+.delete-btn:hover {
+    background-color: #e74c3c;
+}
+

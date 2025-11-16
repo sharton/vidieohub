@@ -34,6 +34,7 @@ body {
     border: 1px solid #ddd;
     padding: 10px;
     border-radius: 5px;
+    justify-content: center;
     background-color: #f9f9f9;
     width: 90%; /* почти вся ширина окна */
     max-width: 1200px;
@@ -42,9 +43,10 @@ body {
 }
 
 .video-card video {
-    width: 100%; /* растягиваем под ширину карточки */
-    height: 60%; /* половина высоты экрана */
+    width: 125vh; /* растягиваем под ширину карточки */
+    height: 90vh; /* половина высоты экрана */
     object-fit: cover; /* видео красиво вписывается, не искажаясь */
+    align-self: center;
 }
 
 .video-description {
@@ -93,4 +95,16 @@ h5 {
     padding: 6px 16px;
     transition: all 0.3s ease; /* плавное наведение */
     cursor: pointer;
+}
+@media (max-width: 1200px) {
+    .video-card video {
+    width: 100%; /* растягиваем под ширину карточки */
+    height: 50vh; /* половина высоты экрана */
+    }
+}
+@media ( max-width: 700px) {
+    .video-card video {
+    width: 100%; /* растягиваем под ширину карточки */
+    height: 30vh; /* половина высоты экрана */
+}
 }

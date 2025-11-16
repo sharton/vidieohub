@@ -1,8 +1,3 @@
-function deleteCard(button) {
-    const card = button.closest('.video-card');
-    card.remove();
-    checkVideos();
-}
 
 function checkVideos() {
     const container = document.getElementById('videos-container');
@@ -14,15 +9,31 @@ function checkVideos() {
         message.style.display = "none";
     }
 }
+function checkNoSavedVideos() {
+    noSavedMessage.style.display = savedContainer.children.length === 1 ? 'block' : 'none';
+}
+
 // Получаем контейнеры
 const savedContainer = document.getElementById('saved-videos');
-const availableContainer = document.getElementById('available_videos');
+const availableContainer = document.getElementById('available-videos');
 const noVideosMessage = document.getElementById('no-videos');
-noVideosMessage.style.display = savedContainer.children.length === 0 ? 'block' : 'none';
+const noSavedMessage = document.getElementById('no-saved-videos'); // для сохранённых
+
+noSavedMessage.style.display = savedContainer.children.length === 0 ? 'block' : 'none';
 
 // Проверка на пустой блок сохраненных видео
 function checkNoVideos() {
     if (savedContainer.children.length === 0) {
+        noVideosMessage.style.display = 'block';
+    } else {
+        noVideosMessage.style.display = 'none';
+    }
+}
+function checkNoAvailableVideos() {
+    const availableContainer = document.getElementById('available-videos');
+    const noVideosMessage = document.getElementById('no-videos');
+
+    if (availableContainer.children.length === 0) {
         noVideosMessage.style.display = 'block';
     } else {
         noVideosMessage.style.display = 'none';
@@ -34,21 +45,21 @@ document.addEventListener('click', (e) => {
     if (e.target.classList.contains('save-btn') || e.target.classList.contains('delete-btn')) {
         const card = e.target.closest('.video-card');
 
-        if (e.target.classList.contains('save-btn')) {
-            // Перемещаем видео в сохраненные
-            savedContainer.appendChild(card);
-            e.target.textContent = 'Удалить';
-            e.target.classList.remove('save-btn');
-            e.target.classList.add('delete-btn');
-        } else {
-            // Перемещаем видео обратно в доступные
-            availableContainer.appendChild(card);
-            e.target.textContent = 'Сохранить';
-            e.target.classList.remove('delete-btn');
-            e.target.classList.add('save-btn');
-        }
-
-        checkNoVideos();
+       if (e.target.classList.contains('save-btn')) {
+    savedContainer.appendChild(card);
+    e.target.textContent = 'Удалить';
+    e.target.classList.remove('save-btn');
+    e.target.classList.add('delete-btn');
+} else {
+    // перенос в доступные вместо удаления
+    availableContainer.appendChild(card);
+    e.target.textContent = 'Сохранить';
+    e.target.classList.remove('delete-btn');
+    e.target.classList.add('save-btn');
+}
+       checkNoVideos();         // проверка доступных видео
+        checkNoSavedVideos();    // проверка сохранённых видео
+        checkNoAvailableVideos();  // проверка доступных видео
     }
 });
 
