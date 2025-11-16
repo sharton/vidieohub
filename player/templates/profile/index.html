@@ -14,11 +14,12 @@
     <img class="profile_picture" src="user.jpg" alt="User" onerror="this.src='default.png'">
     <h2>User123</h2>
     <h3>Ваши сохраненные видео: </h3>
+    <hr style="border: none; height: 3px; background-color: rgb(114, 112, 112); width: 100%;">
     </div>
-    <div id="no-videos" style="display: none; text-align:center; padding:20px;">
+    <div class="save_videos" id="saved-videos">
+        <div id="no-videos" style="display: none; text-align:center; padding:20px;">
     <h3>У вас нет сохранённых видео</h3>
 </div>
-    <div class="save_videos" id="videos-container">
         <!-- Видео 1 -->
         <div class="video-card">
             <a href="https://www.w3schools.com/html/mov_bbb.mp4" target="_blank">
@@ -34,8 +35,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -54,8 +54,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -74,8 +73,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -94,8 +92,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -114,8 +111,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -134,8 +130,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -154,8 +149,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -174,8 +168,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -194,8 +187,7 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
 
@@ -214,29 +206,136 @@
                 <h5>Дата публикации: 14.11.2025</h5>
             </div>
             <div class="delete-row">
-                <h5>Удалить</h5>
-              <button class="delete-btn" onclick="deleteCard(this)">X</button>
+              <button class="delete-btn" onclick="deleteCard(this)">Удалить</button>
             </div>
         </div>
     </div>
-    <script>
-function deleteCard(button) {
-    const card = button.closest('.video-card');
-    card.remove();
-    checkVideos();
-}
+    <hr style="border: none; height: 3px; background-color: rgb(114, 112, 112); width: 100%;">
+</div>
+<div class="available_menu">
+        <div id="no-videos" style="display: none; text-align:center; padding:20px;">
+    <h3>У вас нет доступных видео</h3>
+        </div>
+        <h3>Видео доступные к сохранению:</h3>
+        <hr style="border: none; height: 2px; background-color: rgb(114, 112, 112); width: 100%;">
+        <!-- Видео 1 -->
+        <div class="available_videos" id="available-videos">
+            <div class="video-card">
+                <a href="https://cdn.pixabay.com/video/2016/06/27/3611-172488330_large.mp4" target="_blank">
+                    <video class="video" muted preload="metadata"
+                           onmouseenter="this.play()" 
+                           onmouseleave="this.pause(); this.currentTime = 0;">
+                        <source src="https://cdn.pixabay.com/video/2016/06/27/3611-172488330_large.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="video-description">
+                    <h3>Название</h3>
+                    <h5>Канал</h5>
+                    <h5>Дата публикации: 14.11.2025</h5>
+                </div>
+                <div class="save-row">
+                  <button class="save-btn" onclick="deleteCard(this)">Сохранить</button>
+                </div>
+            </div>
 
-function checkVideos() {
-    const container = document.getElementById('videos-container');
-    const message = document.getElementById('no-videos');
+            <!-- Видео 2 -->
+            <div class="video-card">
+                <a href="https://cdn.pixabay.com/video/2017/05/06/9005-216332135_tiny.mp4" target="_blank">
+                    <video class="video" muted preload="metadata"
+                           onmouseenter="this.play()" 
+                           onmouseleave="this.pause(); this.currentTime = 0;">
+                        <source src="https://cdn.pixabay.com/video/2017/05/06/9005-216332135_tiny.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="video-description">
+                    <h3>Название</h3>
+                    <h5>Канал</h5>
+                    <h5>Дата публикации: 14.11.2025</h5>
+                </div>
+                <div class="save-row">
+                  <button class="save-btn" onclick="deleteCard(this)">Сохранить</button>
+                </div>
+            </div>
 
-    if (container.children.length === 0) {
-        message.style.display = "block";
-    } else {
-        message.style.display = "none";
-    }
-}
-</script>
+            <!-- Видео 3 -->
+            <div class="video-card">
+                <a href="https://cdn.pixabay.com/video/2020/05/22/39788-424022649_tiny.mp4" target="_blank">
+                    <video class="video" muted preload="metadata"
+                           onmouseenter="this.play()" 
+                           onmouseleave="this.pause(); this.currentTime = 0;">
+                        <source src="https://cdn.pixabay.com/video/2020/05/22/39788-424022649_tiny.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="video-description">
+                    <h3>Название</h3>
+                    <h5>Канал</h5>
+                    <h5>Дата публикации: 14.11.2025</h5>
+                </div>
+                <div class="save-row">
+                  <button class="save-btn" onclick="deleteCard(this)">Сохранить</button>
+                </div>
+            </div>
 
+            <!-- Видео 4 -->
+            <div class="video-card">
+                <a href="https://cdn.pixabay.com/video/2015/11/11/1311-145406167_tiny.mp4" target="_blank">
+                    <video class="video" muted preload="metadata"
+                           onmouseenter="this.play()" 
+                           onmouseleave="this.pause(); this.currentTime = 0;">
+                        <source src="https://cdn.pixabay.com/video/2015/11/11/1311-145406167_tiny.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="video-description">
+                    <h3>Название</h3>
+                    <h5>Канал</h5>
+                    <h5>Дата публикации: 14.11.2025</h5>
+                </div>
+                <div class="save-row">
+                  <button class="save-btn" onclick="deleteCard(this)">Сохранить</button>
+                </div>
+            </div>
+
+            <!-- Видео 5 -->
+            <div class="video-card">
+                <a href="https://cdn.pixabay.com/video/2020/06/07/41315-429396382_tiny.mp4" target="_blank">
+                    <video class="video" muted preload="metadata"
+                           onmouseenter="this.play()" 
+                           onmouseleave="this.pause(); this.currentTime = 0;">
+                        <source src="https://cdn.pixabay.com/video/2020/06/07/41315-429396382_tiny.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="video-description">
+                    <h3>Название</h3>
+                    <h5>Канал</h5>
+                    <h5>Дата публикации: 14.11.2025</h5>
+                </div>
+                <div class="save-row">
+                  <button class="save-btn" onclick="deleteCard(this)">Сохранить</button>
+                </div>
+            </div>
+
+            <!-- Видео 6 -->
+            <div class="video-card">
+                <a href="https://cdn.pixabay.com/video/2021/01/03/61037-497754241_tiny.mp4" target="_blank">
+                    <video class="video" muted preload="metadata"
+                           onmouseenter="this.play()" 
+                           onmouseleave="this.pause(); this.currentTime = 0;">
+                        <source src="https://cdn.pixabay.com/video/2021/01/03/61037-497754241_tiny.mp4" type="video/mp4">
+                    </video>
+                </a>
+                <div class="video-description">
+                    <h3>Название</h3>
+                    <h5>Канал</h5>
+                    <h5>Дата публикации: 14.11.2025</h5>
+                </div>
+                <div class="save-row">
+                  <button class="save-btn" onclick="deleteCard(this)">Сохранить</button>
+                </div>
+        </div>
+        </div>
+        <hr style="border: none; height: 2px; background-color: rgb(114, 112, 112); width: 100%;">
+    </div>
+    
+    <script src="script.js"></script>
 </body>
 </html>

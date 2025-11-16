@@ -7,10 +7,30 @@ body {
     flex-wrap: wrap;
     gap: 10px;
 }
+.available_menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+    margin: 30px;
+}
+.available_videos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px;
+    margin: 10px 0px 10px 0px;
+    width: 100vw; /* растягиваем на ширину экрана */
+    box-sizing: border-box; /* чтобы padding не добавлял лишнюю ширину */
+}
 .save_videos{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    padding: 30px;
     gap: 20px;
 }
 .delete-btn {
@@ -31,6 +51,25 @@ body {
 }
 .delete-btn:hover {
     background: #ff1a1a;
+}
+.save-row{
+    display: flex;
+    align-items: center;
+    gap: 10px; /* расстояние между текстом и кнопкой */
+    white-space: nowrap; /* запрещает перенос текста */
+}
+.save-btn{
+    background: #4eff2b;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.save-btn:hover {
+    background: #0fee21;
 }
 .profile_picture{
     border: 3px solid #4CAF50;
