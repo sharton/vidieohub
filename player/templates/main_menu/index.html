@@ -4,290 +4,289 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Video-hub</title>
+
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
 </head>
 <body>
+
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
         <div class="container-fluid">
             <form class="d-flex">
                 <input class="form-control me-2" type="search" placeholder="Введите запрос" aria-label="Search">
                 <button class="btn btn-outline-success" type="submit">🔍</button>
-                <a class="user-button" href="/vidieohub/player/templates/profile/index.html">
+
+                <!-- Профиль, не влияет на видео -->
+                <a class="user-button" href="../profile/index.html">
                     <img src="user.jpg" alt="User">
                 </a>
             </form>
         </div>
     </nav>
-
+    <div class = "videos-container">
     <div class="videos">
-        <!-- Видео 1 -->
-        <div class="video-card">
-            <a href="https://www.w3schools.com/html/mov_bbb.mp4" target="_blank">
+
+        <!-- ШАБЛОН ВИДЕО КАРТОЧКИ:
+        <a href="../video-player/index.html" class="open-player"
+           data-src="..."
+           data-title="..."
+           data-channel="..."
+           data-date="...">
+        -->
+
+        <!-- 1 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://www.w3schools.com/html/mov_bbb.mp4"
+           data-title="Видео 1"
+           data-channel="Канал 1"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
                        onmouseenter="this.play()" 
                        onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 1</h3>
+                    <h5>Канал 1</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 2 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4" target="_blank">
+        <!-- 2 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+           data-title="Видео 2"
+           data-channel="Канал 2"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 2</h3>
+                    <h5>Канал 2</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 3 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" target="_blank">
+        <!-- 3 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+           data-title="Видео 3"
+           data-channel="Канал 3"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 3</h3>
+                    <h5>Канал 3</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 4 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" target="_blank">
+        <!-- 4 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+           data-title="Видео 4"
+           data-channel="Канал 4"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 4</h3>
+                    <h5>Канал 4</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 5 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" target="_blank">
+        <!-- 5 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+           data-title="Видео 5"
+           data-channel="Канал 5"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 5</h3>
+                    <h5>Канал 5</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 6 -->
-        <div class="video-card">
-            <a href="https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4" target="_blank">
+        <!-- 6 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://cdn.pixabay.com/video/2016/06/27/3611-172488330_large.mp4"
+           data-title="Видео 6"
+           data-channel="Канал 6"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4" type="video/mp4">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
+                    <source src="https://cdn.pixabay.com/video/2016/06/27/3611-172488330_large.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 6</h3>
+                    <h5>Канал 6</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 7 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerSlides.mp4" target="_blank">
+        <!-- 7 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://cdn.pixabay.com/video/2017/05/06/9005-216332135_tiny.mp4"
+           data-title="Видео 7"
+           data-channel="Канал 7"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerSlides.mp4" type="video/mp4">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
+                    <source src="https://cdn.pixabay.com/video/2017/05/06/9005-216332135_tiny.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 7</h3>
+                    <h5>Канал 7</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 8 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4" target="_blank">
+        <!-- 8 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+           data-title="Видео 8"
+           data-channel="Канал 8"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 8</h3>
+                    <h5>Канал 8</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 9 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" target="_blank">
+        <!-- 9 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+           data-title="Видео 9"
+           data-channel="Канал 9"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 9</h3>
+                    <h5>Канал 9</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Видео 10 -->
-        <div class="video-card">
-            <a href="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" target="_blank">
+        <!-- 10 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+           data-title="Видео 10"
+           data-channel="Канал 10"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()" 
-                       onmouseleave="this.pause(); this.currentTime = 0;">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
                     <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 10</h3>
+                    <h5>Канал 10</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
-
-        <div class="video-card">
-            <a href="{{ video.video_file.url }}" target="_blank">
+        </a>
+ 
+        <!-- 11 -->
+        <a href="../video-player/index.html" class="open-player"
+           data-src="https://cdn.pixabay.com/video/2020/05/22/39788-424022649_tiny.mp4"
+           data-title="Видео 10"
+           data-channel="Канал 10"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()"
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="{{ video.video_file.url }}" type="video/mp4">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
+                    <source src="https://cdn.pixabay.com/video/2020/05/22/39788-424022649_tiny.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 11</h3>
+                    <h5>Канал 11</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <div class="video-card">
-            <a href="{{ video.video_file.url }}" target="_blank">
+        <!-- 12 -->
+         <a href="../video-player/index.html" class="open-player"
+           data-src="https://cdn.pixabay.com/video/2020/06/07/41315-429396382_tiny.mp4"
+           data-title="Видео 10"
+           data-channel="Канал 10"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()"
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="{{ video.video_file.url }}" type="video/mp4">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
+                    <source src="https://cdn.pixabay.com/video/2020/06/07/41315-429396382_tiny.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 12</h3>
+                    <h5>Канал 12</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
-        </div>
+        </a>
 
-        <div class="video-card">
-            <a href="{{ video.video_file.url }}" target="_blank">
+        <!-- 13 -->
+         <a href="../video-player/index.html" class="open-player"
+           data-src="https://cdn.pixabay.com/video/2021/01/03/61037-497754241_tiny.mp4"
+           data-title="Видео 10"
+           data-channel="Канал 10"
+           data-date="14.11.2025">
+            <div class="video-card">
                 <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()"
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="{{ video.video_file.url }}" type="video/mp4">
+                       onmouseenter="this.play()" onmouseleave="this.pause(); this.currentTime = 0;">
+                    <source src="https://cdn.pixabay.com/video/2021/01/03/61037-497754241_tiny.mp4" type="video/mp4">
                 </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
+                <div class="video-description">
+                    <h3>Видео 13</h3>
+                    <h5>Канал 13</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
             </div>
+        </a>
         </div>
-
-        <div class="video-card">
-            <a href="{{ video.video_file.url }}" target="_blank">
-                <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()"
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="{{ video.video_file.url }}" type="video/mp4">
-                </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
-            </div>
-        </div>
-
-        <div class="video-card">
-            <a href="{{ video.video_file.url }}" target="_blank">
-                <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()"
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="{{ video.video_file.url }}" type="video/mp4">
-                </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
-            </div>
-        </div>
-
-        <div class="video-card">
-            <a href="{{ video.video_file.url }}" target="_blank">
-                <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()"
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="{{ video.video_file.url }}" type="video/mp4">
-                </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
-            </div>
-        </div>
-
-        <div class="video-card">
-            <a href="{{ video.video_file.url }}" target="_blank">
-                <video class="video" muted preload="metadata"
-                       onmouseenter="this.play()"
-                       onmouseleave="this.pause(); this.currentTime = 0;">
-                    <source src="{{ video.video_file.url }}" type="video/mp4">
-                </video>
-            </a>
-            <div class="video-description">
-                <h3>Название</h3>
-                <h5>Канал</h5>
-                <h5>Дата публикации: 14.11.2025</h5>
-            </div>
-        </div>
-
-        
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
