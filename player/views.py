@@ -7,3 +7,8 @@ class VideoListView(ListView):
     template_name = "videos/video_list.html"
     context_object_name = "videos"
 
+class VideoDetailView(DetailView):
+    model = Video
+    template_name = "videos/video_detail.html"
+    context_object_name = "video"
+
