@@ -1,0 +1,51 @@
+{% extends '../base.html' %}
+{% load static %}
+
+{% block title %}главная страница{% endblock %}
+
+{% block content %}
+
+
+    <div class="main_video">
+        <div class="video-card">
+            <video id="mainPlayer" controls>
+                <source id="mainSource" src="" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="video-description">
+                <h3 id="videoTitle">Название</h3>
+                <h5 id="videoChannel">Канал</h5>
+                <h5 id="videoDate">Дата публикации: 14.11.2025</h5>
+            </div>
+        </div>
+    </div>
+
+  <!-- вав -->
+  
+            <div class="video-card">
+                <video class="video" muted preload="metadata"
+                       onmouseenter="this.play()" 
+                       onmouseleave="this.pause(); this.currentTime = 0;">
+                    <source src="{{ video.video_file.url }}" type="video/mp4">
+                </video>
+                <div class="video-description">
+                    <h3>{{ video.title }}</h3>
+                    <h5>{{ video.author.username }}</h5>
+                    <p>Дата публикации: 14.11.2025</p>
+                </div>
+            </div>
+        </a>
+  
+
+
+
+
+
+  
+
+
+       
+
+
+
+{% endblock %}
